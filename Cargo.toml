@@ -1,0 +1,18 @@
+[package]
+name = "lapse"
+version = "0.1.0"
+edition = "2024"
+description = "A lightweight, local timelapse camera for focused work sessions"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6.0"
+gstreamer = "0.25.3"
+gtk4 = "0.11.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]
+tempfile = "3.23"

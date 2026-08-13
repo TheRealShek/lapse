@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Lapse
+Comment=Create a local timelapse of your work session
+Exec=lapse
+Icon=camera-web
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=timelapse;camera;focus;work;
